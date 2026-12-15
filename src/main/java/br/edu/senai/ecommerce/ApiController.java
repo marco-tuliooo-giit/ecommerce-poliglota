@@ -17,6 +17,7 @@ public class ApiController {
         this.carts = carts; this.checkout = checkout; this.semantic = semantic; this.jdbc = jdbc;
     }
 
+    
     @GetMapping("/health")
     public Map<String, Object> health() {
         if (!semantic.ready()) throw new ResponseStatusException(HttpStatus.SERVICE_UNAVAILABLE, "Indexando catálogo");
