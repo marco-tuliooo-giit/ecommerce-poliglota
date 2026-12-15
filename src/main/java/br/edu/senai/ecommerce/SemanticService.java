@@ -16,6 +16,7 @@ import org.springframework.web.client.HttpClientErrorException;
 import org.springframework.web.client.RestClient;
 import org.springframework.web.server.ResponseStatusException;
 
+
 @Service
 public class SemanticService implements ApplicationRunner {
     private static final Logger LOG = LoggerFactory.getLogger(SemanticService.class);
