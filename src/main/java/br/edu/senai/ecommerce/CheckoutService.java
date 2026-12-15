@@ -20,6 +20,7 @@ public class CheckoutService {
     public record Order(long pedidoId, String usuarioId, UUID revisao,
                         BigDecimal total, List<OrderItem> itens, boolean repetido) {}
 
+                        
     public CheckoutService(CartService carts, JdbcTemplate jdbc, TransactionTemplate tx,
                            @Value("${app.demo-failure-enabled}") boolean demoEnabled) {
         this.carts = carts;
