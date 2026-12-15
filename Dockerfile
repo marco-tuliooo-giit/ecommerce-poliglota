@@ -10,4 +10,5 @@ RUN groupadd -r app && useradd -r -g app app
 COPY --from=build /app/target/app.jar app.jar
 USER app
 EXPOSE 8080
+
 ENTRYPOINT ["java","-jar","/app/app.jar"]
