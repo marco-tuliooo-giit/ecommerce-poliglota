@@ -1,4 +1,5 @@
 INSERT INTO produtos (id,nome,descricao,categoria,preco,estoque) VALUES
+
 (1,'Saco de dormir Boreal','Isolamento térmico sintético para viagens de camping de inverno, noites geladas ao ar livre, trilhas e descanso confortável em temperaturas baixas. Compacto e fácil de transportar.','Camping',289.90,25),
 (2,'Jaqueta Montanha','Casaco impermeável com forro térmico para escalada, caminhadas na serra e aventuras em clima frio. Protege do vento e da chuva.','Camping',349.90,18),
 (3,'Garrafa térmica Expedition','Recipiente de aço de parede dupla que conserva café, chá ou sopa quente durante longas trilhas e acampamentos em dias frios.','Camping',119.90,40),
