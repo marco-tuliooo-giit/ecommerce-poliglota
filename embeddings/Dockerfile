@@ -6,4 +6,5 @@ RUN pip install --no-cache-dir torch==2.5.1 --index-url https://download.pytorch
 RUN python -c "from sentence_transformers import SentenceTransformer; SentenceTransformer('sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2')"
 COPY app.py .
 EXPOSE 8000
+
 CMD ["uvicorn","app:app","--host","0.0.0.0","--port","8000"]
