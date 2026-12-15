@@ -12,6 +12,7 @@ class Texts(BaseModel):
 def health():
     return {"status": "ok", "dimensions": model.get_sentence_embedding_dimension()}
 
+
 @app.post("/embed")
 def embed(request: Texts):
     if not 1 <= len(request.texts) <= 64 or any(not t.strip() or len(t) > 4000 for t in request.texts):
