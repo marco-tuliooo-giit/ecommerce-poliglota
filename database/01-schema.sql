@@ -14,6 +14,7 @@ CREATE TABLE pedidos (
  total NUMERIC(18,2) NOT NULL CHECK (total > 0),
  CONSTRAINT pedido_idempotente UNIQUE (usuario_id, carrinho_revisao)
 );
+
 CREATE TABLE itens_pedido (
  pedido_id BIGINT NOT NULL REFERENCES pedidos(id),
  produto_id BIGINT NOT NULL REFERENCES produtos(id),
