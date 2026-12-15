@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: ecommerce-poliglota
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/ecommerce}
+    username: ${SPRING_DATASOURCE_USERNAME:ecommerce}
+    password: ${SPRING_DATASOURCE_PASSWORD:ecommerce_demo_local}
+  data:
+    redis:
+      host: ${SPRING_DATA_REDIS_HOST:localhost}
+      timeout: 5s
+server:
+  error:
+    include-message: always
+app:
+  qdrant-url: ${QDRANT_URL:http://localhost:6333}
+  embeddings-url: ${EMBEDDINGS_URL:http://localhost:8000}
+  demo-failure-enabled: ${DEMO_FAILURE_ENABLED:false}
