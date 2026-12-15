@@ -54,6 +54,7 @@ def main():
     initial = stock(1)
     assert initial >= 3, "Use seed limpo"
     c = add(user, 1, 2)
+    
     assert c["itens"] == {"1": 2}
     c = request("PUT", f"/carrinhos/{user}/itens/1", {"quantidade": 3})[1]
     assert c["itens"] == {"1": 3} and stock(1) == initial
