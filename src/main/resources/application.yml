@@ -13,6 +13,7 @@ server:
   error:
     include-message: always
 app:
+
   qdrant-url: ${QDRANT_URL:http://localhost:6333}
   embeddings-url: ${EMBEDDINGS_URL:http://localhost:8000}
   demo-failure-enabled: ${DEMO_FAILURE_ENABLED:false}
